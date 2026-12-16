@@ -1,0 +1,62 @@
+Photo to 3D Live Wallpaper
+
+Terms of use · Version of 16 December 2026
+
+com.krixoko.wallpapers
+
+How to use Photo to 3D Live Wallpaper, protect your data and understand your rights if something goes wrong.
+
+Wallpapers and personal photos
+
+Before choosing a private photo, consider who can see your home or lock screen. Included artwork is subject to its applicable licence. An export feature alone does not grant resale rights. Motion and display depend on your device and launcher.
+
+When these terms apply
+
+I am Alex Ovcinnikov, the developer of Photo to 3D Live Wallpaper. These terms cover your use of the app in relation to me. They apply only if validly agreed between us. Viewing this page or continuing to use the app does not by itself change any existing contract.
+
+The version we agreed on applies. Individually agreed terms take precedence. You retain all mandatory rights under the law applicable to you.
+
+Use and content
+
+You may use the app on your devices within the agreed scope. You retain your rights to your own content. When using or sharing other people’s material, respect their rights, especially rights in images, audio and personal information.
+
+Separate licences govern components such as open-source software and licensed media. Uses permitted by law remain permitted.
+
+Backups and data loss
+
+Where reasonably possible, keep a separate copy of important originals and results outside the app. Before deleting, overwriting, changing devices or uninstalling, check that you can open and use your backup.
+
+The liability rules below apply to data loss. A missing backup does not automatically bar a claim. Applicable law determines whether any contribution to the loss affects the claim.
+
+Services and purchases
+
+The operating system, hardware and availability of external services can affect individual features. Separate services you obtain from other providers are governed by your agreements with them. I remain responsible for my own obligations, including when I ask others to perform them.
+
+Before confirming an optional purchase through Google Play, review what is included, the price and the identified seller. Your purchase rights and any statutory rights of withdrawal and refund remain unaffected.
+
+Features and legal remedies
+
+These terms give no additional guarantee of error-free operation, uninterrupted availability or a particular result. Agreed features and express guarantees remain binding.
+
+You retain statutory remedies for defects or failure to supply the app, as well as rights to required updates, including security updates.
+
+Liability
+
+The limits below do not apply to intent, gross negligence, death, personal injury, harm to health, fraudulent concealment of a defect or liability under an express guarantee. Statutory rules apply without these limits to mandatory claims, including those under product liability and data protection law.
+
+For other losses, where German law applies, the following rules govern ordinary negligence. If I breach an essential contractual duty, my liability is limited to the loss typical of the contract that was foreseeable when we entered into it. An essential duty is one that makes proper performance of the contract possible and on which you can ordinarily rely.
+
+Under the same conditions, I am not liable for ordinary negligence in breaching other duties. These rules also cover the conduct of my legal representatives and those who help me perform my obligations. In all other cases, statutory liability applies.
+
+Contact and privacy
+
+If a feature fails, please describe what happened and include the app version if available. Do not send passwords or confidential files. Contacting me is not a condition for exercising your legal rights.
+
+The privacy policy explains which data the app and associated services process. These terms do not constitute consent to processing personal data.
+
+Alex Ovcinnikov, Theodor-Fontane-Str. 28, 09127 Chemnitz, Germany
+kroxoko@gmail.com
+
+Privacy policy · https://krixoko.github.io/wallpapers3duhd-privacy/index.html
+
+https://krixoko.github.io/wallpapers3duhd-privacy/terms.html

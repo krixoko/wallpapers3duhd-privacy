@@ -1,0 +1,62 @@
+3D Live-Hintergründe aus Fotos
+
+Nutzungsbedingungen · Fassung vom 16. Dezember 2026
+
+com.krixoko.wallpapers
+
+Was du bei 3D Live-Hintergründe aus Fotos beachten solltest, wie du deine Daten schützt und welche Rechte du bei Problemen hast.
+
+Motive und eigene Fotos
+
+Prüfe vor der Verwendung eines privaten Fotos, wer deinen Start- oder Sperrbildschirm sehen kann. Für mitgelieferte Motive gelten die jeweiligen Nutzungsrechte. Eine Exportfunktion allein gibt kein Recht zum Weiterverkauf. Bewegung und Darstellung hängen von Gerät und Launcher ab.
+
+Wann diese Bedingungen gelten
+
+Ich bin Alex Ovcinnikov und entwickle 3D Live-Hintergründe aus Fotos. Diese Bedingungen betreffen die Nutzung der App im Verhältnis zwischen dir und mir. Sie gelten nur, wenn wir sie wirksam vereinbart haben. Der Aufruf dieser Seite oder die weitere Nutzung der App allein ändert keinen bestehenden Vertrag.
+
+Maßgeblich ist die vereinbarte Fassung. Individuelle Absprachen haben Vorrang. Zwingende Rechte, die dir nach dem für dich geltenden Recht zustehen, bleiben erhalten.
+
+Nutzung und Inhalte
+
+Du darfst die App auf deinen Geräten im vereinbarten Umfang nutzen. An deinen eigenen Inhalten behältst du deine Rechte. Beachte beim Verwenden und Weitergeben fremder Inhalte die Rechte anderer, insbesondere an Bildern, Tonaufnahmen und persönlichen Informationen.
+
+Für gesondert lizenzierte Bestandteile wie Open-Source-Software und Medien gelten die jeweiligen Lizenzen. Gesetzlich erlaubte Nutzungen bleiben zulässig.
+
+Datensicherung und Datenverlust
+
+Bewahre wichtige Originale und Ergebnisse auch außerhalb der App auf, soweit das möglich und zumutbar ist. Prüfe vor dem Löschen, Überschreiben, Gerätewechsel oder Deinstallieren, ob sich die Sicherung öffnen und verwenden lässt.
+
+Bei einem Datenverlust gelten die Haftungsregeln unten. Eine fehlende Sicherung schließt Ansprüche nicht automatisch aus. Ob ein eigener Beitrag zum Schaden zu berücksichtigen ist, richtet sich nach dem Gesetz.
+
+Dienste und Käufe
+
+Betriebssystem, Geräte und die Verfügbarkeit externer Dienste können einzelne Funktionen beeinflussen. Für eigenständige Leistungen anderer Anbieter gelten deren Vereinbarungen mit dir. Für meine eigenen Pflichten bleibe ich verantwortlich, auch wenn ich andere mit ihrer Erfüllung beauftrage.
+
+Bei einem optionalen Kauf über Google Play prüfe bitte vor der Bestätigung den Leistungsumfang, den Preis und den angegebenen Vertragspartner. Deine Rechte aus dem Kauf sowie gesetzliche Widerrufs- und Erstattungsrechte bleiben unberührt.
+
+Funktionen und Mängelrechte
+
+Ich gebe mit diesen Bedingungen keine zusätzliche Garantie für fehlerfreien Betrieb, ununterbrochene Verfügbarkeit oder ein bestimmtes Ergebnis. Vereinbarte Eigenschaften und ausdrücklich übernommene Garantien bleiben verbindlich.
+
+Deine gesetzlichen Rechte bei Mängeln und bei ausbleibender Bereitstellung sowie Ansprüche auf erforderliche Aktualisierungen einschließlich Sicherheitsupdates bleiben bestehen.
+
+Haftung
+
+Bei Vorsatz, grober Fahrlässigkeit, Verletzung von Leben, Körper oder Gesundheit, arglistigem Verschweigen eines Mangels und im Umfang einer übernommenen Garantie gelten die gesetzlichen Regeln ohne die nachstehenden Beschränkungen. Gleiches gilt für zwingende Ansprüche, insbesondere aus Produkthaftung und Datenschutz.
+
+Für sonstige Schäden gelten die folgenden Grenzen nur, wenn deutsches Recht anwendbar ist. Bei leicht fahrlässiger Verletzung einer wesentlichen Vertragspflicht ist meine Haftung auf den bei Vertragsschluss vorhersehbaren, vertragstypischen Schaden begrenzt. Wesentlich ist eine Pflicht, ohne deren Erfüllung der Vertrag nicht ordnungsgemäß durchgeführt werden kann und auf deren Einhaltung du regelmäßig vertrauen darfst.
+
+Für die leicht fahrlässige Verletzung anderer Pflichten ist meine Haftung unter denselben Voraussetzungen ausgeschlossen. Diese Regelungen erfassen auch das Verhalten meiner gesetzlichen Vertreter und der Personen, die mir bei der Erfüllung meiner Pflichten helfen. In allen übrigen Fällen gilt die gesetzliche Haftung.
+
+Kontakt und Datenschutz
+
+Wenn eine Funktion ausfällt, beschreibe bitte den Vorgang und nenne möglichst die App-Version. Schicke keine Passwörter oder vertraulichen Dateien. Eine Kontaktaufnahme ist keine Voraussetzung für deine gesetzlichen Rechte.
+
+Die Datenschutzerklärung erläutert die Verarbeitung von Daten in der App und bei beteiligten Diensten. Diese Nutzungsbedingungen sind keine Einwilligung in die Verarbeitung personenbezogener Daten.
+
+Alex Ovcinnikov, Theodor-Fontane-Str. 28, 09127 Chemnitz, Deutschland
+kroxoko@gmail.com
+
+Datenschutzerklärung · https://krixoko.github.io/wallpapers3duhd-privacy/de.html
+
+https://krixoko.github.io/wallpapers3duhd-privacy/nutzungsbedingungen.html
